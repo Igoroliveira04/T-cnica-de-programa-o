@@ -1,0 +1,21 @@
+body{
+    background-color: rgb(146, 146, 184);
+}
+
+p{
+    font-size: 45px;
+    text-align: center;
+}
+
+.imagens{
+    text-align: center;
+
+}
+
+h1{
+    text-align: center;
+    background-color: aqua;
+    color: brown;
+
+}
+
